@@ -3,7 +3,7 @@ This wiki is a guide to using the "clean-sky" radiative calculations within WRF-
 The analysis enabled by the scripts provided here was described in Ghan et al (2012); and the application of this analysis within WRF-Chem is described in Archer-Nicholls et al (2016). If you use the scripts provided here please do reference these two papers in your publications (and provide a link to this repository).
 
 ### Contents
-1. WRF-Chem Code Description
+1. WRF-Chem code description
 2. WRF-Chem scenario setup, and namelist settings to use
 3. Post-processing analysis scripts.
 
